@@ -1,0 +1,11 @@
+{
+  "name": "PARSIAN ESTATE",
+  "short_name": "PARSIAN",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#092b25",
+  "theme_color": "#092b25",
+  "lang": "fa",
+  "dir": "rtl",
+  "icons": [{"src":"assets/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
