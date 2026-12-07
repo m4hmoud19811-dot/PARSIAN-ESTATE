@@ -1,0 +1,4 @@
+PARSIAN ESTATE
+Version: 0.3.0
+Build: 2026-12-07
+Backend: Supabase-ready (requires owner setup)
